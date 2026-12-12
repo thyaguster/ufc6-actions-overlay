@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **Retired — use [UFC 6 Parsectagon Overlay](https://github.com/thyaguster/ufc6-parsectagon-overlay).**
+>
+> UFC 6 Actions Overlay has been replaced by Parsectagon Overlay. This repository is archived and no longer maintained.
+>
+> **[Download the current installer](https://github.com/thyaguster/ufc6-parsectagon-overlay/releases/latest)** · **[Current documentation and support](https://github.com/thyaguster/ufc6-parsectagon-overlay)**
+>
+> Existing users should use the Parsectagon Overlay installer to update their installation. See the [upgrade instructions](https://github.com/thyaguster/ufc6-parsectagon-overlay#readme).
+> The Actions Overlay documentation and downloads below are retained for historical reference.
+
 <p align="center"><img src="installer/assets/overlay.png" width="96" alt="UFC 6 Actions Overlay icon"></p>
 
 <h1 align="center">UFC 6 Actions Overlay</h1>
